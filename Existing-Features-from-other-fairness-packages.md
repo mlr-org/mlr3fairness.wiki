@@ -42,4 +42,4 @@
 1. Manhattan Distance
 1. Accuracy
 
-About 70 different metrics.
+（About 70 different metrics, could check the API documents)[https://aif360.readthedocs.io/en/latest/]
