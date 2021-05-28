@@ -1,1 +1,18 @@
 # Existing Features from other fairness packages:
+
+## AI Fairness 360:
+
+### Reporting Metrics:
+1. Accuracy parity metric : (TP + TN) / (TP + FP + TN + FN)
+1. Demographic parity metric : (TP + FP)
+1. Equalized Odds metric : TP / (TP + FN)
+1. False Negative Rate (FNR) parity metric : FN / (TP + FN)
+1. False Positive Rate (FPR) parity metric :  FP / (TN + FP)
+1. Matthews Correlation Coefficient (MCC) parity metric :  (TP × TN - FP × FN) / sqrt((TP + FP) × (TP + FN) × (TN + FP) × (TN + FN))
+1. Negative Predictive Value (NPV) parity metric : TN / (TN + FN)
+1. Predictive Rate Parity metric : TP / (TP + FP)
+1. Proportional parity metric : (TP + FP) / (TP + FP + TN + FN
+1. ROC AUC parity metric
+1. Specificity parity metric : TN / (TN + FP)
+
+## Fairness package:
