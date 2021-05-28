@@ -1,6 +1,6 @@
 # Existing Features from other fairness packages:
 
-## AI Fairness 360:
+## Fairness package:
 
 ### Reporting Metrics:
 1. Accuracy parity metric : (TP + TN) / (TP + FP + TN + FN)
@@ -15,4 +15,4 @@
 1. ROC AUC parity metric
 1. Specificity parity metric : TN / (TN + FP)
 
-## Fairness package:
+## aif360 package:
