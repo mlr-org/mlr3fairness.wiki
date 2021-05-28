@@ -41,3 +41,5 @@
 1. Mahalanobis Distance
 1. Manhattan Distance
 1. Accuracy
+
+About 70 different metrics.
