@@ -16,3 +16,10 @@
 1. Specificity parity metric : TN / (TN + FP)
 
 ## aif360 package:
+
+### Debiasing Strategies：
+
+1. !(Reweighing)[https://en.wikipedia.org/wiki/Fairness_(machine_learning)#Reweighing]
+1. 
+
+### Reporting Metrics
