@@ -2,7 +2,7 @@
 # Planned Timeline
 ## May 17 - June 7, 2021
 * Communicate on the expected results and discuss some details. 
-* Remain constant touch with my mentors using Zoom and Google Docs. 
+* Remain in constant touch with my mentors using Zoom and Google Docs. 
 * Settle the final design principle according to user requirements and feasibility.
 * Set up the development environment and job management board for TODO list and weekly report.
 
