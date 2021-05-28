@@ -7,6 +7,8 @@ To be more specifically, there are three milestones of this project:
 * Implement debiasing methods.
 * Create appropriate visualizations.
 
+# Existing Features from other fairness packages:
+
 # Planned Timeline
 ## May 17 - June 7, 2021
 * Communicate on the expected results and discuss some details. 
