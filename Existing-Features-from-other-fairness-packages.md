@@ -19,7 +19,7 @@
 
 ### Debiasing Strategies：
 
-1. !(Reweighing)[https://en.wikipedia.org/wiki/Fairness_(machine_learning)#Reweighing]
-1. 
+1. [Reweighing](https://en.wikipedia.org/wiki/Fairness_(machine_learning)#Reweighing)
+1. [Adversarial debiasing](https://en.wikipedia.org/wiki/Fairness_(machine_learning)#Adversarial_debiasing)
 
 ### Reporting Metrics
