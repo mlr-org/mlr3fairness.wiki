@@ -8,11 +8,17 @@
 
 ## June 7 - June 14
 
+Extend the measure class to be able to investigate and quantify performances on a sub-group level by inheriting from the parent class and add some metrics from the fairness package or implement specific metrics. Create the corresponding documentations and demo cases.
+
 ## June 14 - June 21
 
 ## June 21 - June 28
 
+Implement popular fairness metrics by connecting to the fairness package or AI fairness 360. Design and adjust the visualization and metrics of other packages. Implement visualizations for auditing.
+
 ## June 28 - July 5
+
+Define a clean API for fairness auditing in mlr3. Create the corresponding documentations and demos for better usage.
 
 ## July 5 - July 12
 
@@ -23,13 +29,19 @@ The delivered results should be the measure class of sub-group level prediction 
 
 ## July 16 - July 23
 
+Implement debiasing strategies as pre or post processing PipeOperators in the style of the mlr3 pipelines package. One of the possible approaches would be inherited from AIF360. Might research and reimplement other published debiasing algorithms as needed if there is extra time.
+
 ## July 23 - July 30
 
 ## July 30 - Aug 6
 
+Create an introduction vignette and demos for debiasing algorithms to showcase the new package. If the progress is left behind, that time could be used to catch up the unfinished progress. Otherwise this time could be used to add extra features as required or checking the coding style and design principles.
+
 ## Aug 6 - Aug 13
 
 ## Aug 13 - Aug 20
+
+Finishing the package, create the pull request and release it on github. Check the code style and design principles.
 
 ## Aug 16 - Aug 23
 **Final Evaluations**:
