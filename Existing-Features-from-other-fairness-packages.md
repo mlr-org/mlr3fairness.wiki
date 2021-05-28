@@ -31,3 +31,13 @@
 1. [Prejudice Remover](https://github.com/Trusted-AI/AIF360/blob/master/aif360/algorithms/inprocessing/prejudice_remover.py)
 
 ### Reporting Metrics
+
+1. Statistical Parity Difference
+1. Equal Opportunity Difference
+1. Average Odds Difference
+1. Disparate Impact
+1. Theil Index
+1. Euclidean Distance
+1. Mahalanobis Distance
+1. Manhattan Distance
+1. Accuracy
