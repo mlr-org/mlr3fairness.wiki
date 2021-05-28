@@ -6,3 +6,5 @@ To be more specifically, there are three milestones of this project:
 * Create or integrate fairness metrics.
 * Implement debiasing methods.
 * Create appropriate visualizations.
+
+![mlr3 family](https://www.wei-siyi.com/images/mlr3_demo.jpg)
