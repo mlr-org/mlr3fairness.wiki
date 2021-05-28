@@ -21,5 +21,7 @@
 
 1. [Reweighing](https://en.wikipedia.org/wiki/Fairness_(machine_learning)#Reweighing)
 1. [Adversarial debiasing](https://en.wikipedia.org/wiki/Fairness_(machine_learning)#Adversarial_debiasing)
+1. [Reject Option Based Classification](https://en.wikipedia.org/wiki/Fairness_(machine_learning)#Reject_Option_based_Classification)
+1. [Optimized Pre-Processing](https://arxiv.org/abs/1704.03354)
 
 ### Reporting Metrics
