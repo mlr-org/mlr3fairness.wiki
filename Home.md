@@ -19,3 +19,12 @@ Other than reporting metrics. The algorithms developed by the research community
 
 The proposed final result of this project is that mlr3 users could use mlr3 fairness and other mlr3 packages to detect the impartiality and mitigate bias in the datasets and models.
 
+# Proposed Results
+
+1. Extend the measure class to be able to investigate and quantify performances on a subgroup level. 
+1. Implement popular fairness metrics by connecting to the fairness package or AI fairness 360.
+1. Define a clean API for fairness auditing in mlr3.
+1. Implement visualizations for auditing using ggplot2 or directly inherit from fairness packages.
+1. Implement debiasing strategies as pre and post processing PipeOperators in the style of the mlr3 pipelines package. One of the possible approaches would be inherited from AIF360, which supports some bias mitigation algorithms like reweighing, equalized Odds Postprocessing and Adversarial Debiasing.
+1. Create an introduction vignette and demos for debiasing algorithms to showcase the new package.
+
