@@ -25,6 +25,9 @@ To be more specifically, there are three milestones of this project:
 ## July 5 - July 12
 
 ## July 12 - July 16
+**Midterm Evaluations**:
+
+The delivered results should be the measure class of sub-group level prediction performances. Which contain the fairness metrics that are helpful for the users to evaluate the fairness of datasets. And the visualizations and API with documentation and demos for auditing.
 
 ## July 16 - July 23
 
@@ -38,4 +41,5 @@ To be more specifically, there are three milestones of this project:
 
 ## Aug 16 - Aug 23
 **Final Evaluations**:
+
 The delivered results should be the debiasing algorithms in mlr3 PipeOperators. With clear documentation and showcases. Some examples about how to use the mlr3 ecosystem to detect the fairness problems of models or datasets, and use debiasing algorithms to correct such biases.
