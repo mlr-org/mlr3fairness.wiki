@@ -10,3 +10,4 @@
 | What-If | Active|Google |  [Link](https://pair-code.github.io/what-if-tool/ai-fairness.html)  | No| Unknown|
 | Scikit-fairness | Merged by Fairlearn| OpenSource |[Link](https://github.com/koaning/scikit-fairness)| Yes | Python |
 |Ethics & Algorithms Toolkit|Inactive|Unknown|[Link](https://ethicstoolkit.ai/)|Yes|Unknown|
+|Fair Models|Active|Open Source|[Link](https://github.com/ModelOriented/fairmodels)|Yes|R|
