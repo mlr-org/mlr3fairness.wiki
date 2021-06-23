@@ -8,9 +8,11 @@
 
 ## June 7 - June 14
 
-Extend the measure class to be able to investigate and quantify performances on a sub-group level by inheriting from the parent class and add some metrics from the fairness package or implement specific metrics. Create the corresponding documentations and demo cases.
+Create the documentation and set up the infrastructure of the R package. Update the wiki page and the project board. Research on the other similar fairness packages and come up with a list of some metrics need to be implemented first. Process two toy datasets (COMPAS and Adult) and merge it to mlr3 infrastructure.
 
 ## June 14 - June 21
+
+Review the codes of mlr3 Metric Class and mlr3measures. Set up the design principle of fairness metrics. Create MetricFairness and defined the first Metric (Groupwise False Positive Bias) and its documentation.
 
 ## June 21 - June 28
 
