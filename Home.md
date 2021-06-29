@@ -6,7 +6,7 @@ To be more specifically, there are three milestones of this project:
 * Create or integrate fairness metrics.
     * Create new R6 Class called "FairnessMeasures" that could make use of current measures from "mlr3" or "mlr3measures". This new class will be the foundation to generate fairness metrics.
     * Create other needed but non-existing fairness measures.
-    * Create a list of fairness metrics demo.
+    * Create [a list of fairness metrics demo.](https://github.com/mlr-org/mlr3fairness/wiki/Fairness-Metric-Demo)
 * Implement debiasing methods.
 * Create appropriate visualizations.
 
