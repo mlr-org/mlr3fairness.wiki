@@ -4,6 +4,7 @@ The prior goal of this project is to implement a new fairness package that is we
 
 To be more specifically, there are three milestones of this project:
 * Create or integrate fairness metrics.
+    * Create new R6 Class called "FairnessMeasures" that could make use of current measures from "mlr3" or "mlr3measures". This new class will be the foundation to generate fairness metrics.
 * Implement debiasing methods.
 * Create appropriate visualizations.
 
