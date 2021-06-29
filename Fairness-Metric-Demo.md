@@ -1,2 +1,2 @@
-# The following demos are the demonstration of how to use FairnessMetrics Class:
+# The following demos are the demonstrations of how to use FairnessMetrics Class:
 
