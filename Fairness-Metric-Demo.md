@@ -10,28 +10,28 @@ predictions = learner$predict(adult_test)
 
 ## Simple Metrics
 
-* False Positive Rate Bias
+1. False Positive Rate Bias
 
 ```r
 me = MeasureFairness$new("groupwise_abs_diff", base_measure = msr("classif.fpr"))
 predictions$score(me, task = adult_test)
 ```
 
-* False Negative Rate Bias
+1. False Negative Rate Bias
 
 ```r
 me = MeasureFairness$new("groupwise_abs_diff", base_measure = msr("classif.fnr"))
 predictions$score(me, task = adult_test)
 ```
 
-* False Positive Rate Ratios
+1. False Positive Rate Ratios
 
 ```r
 me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.fpr"))
 predictions$score(me, task = adult_test)
 ```
 
-* True Positive Rate Ratios
+1. True Positive Rate Ratios
 
 ```r
 me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.tpr"))
@@ -40,7 +40,7 @@ predictions$score(me, task = adult_test)
 
 ## Metrics based on Binary Outcome [Source: (wikipedia)](https://en.wikipedia.org/wiki/Fairness_(machine_learning))
 
-* Predictive parity, also referred to as outcome test.
+1. Predictive parity, also referred to as outcome test.
 
 A classifier satisfies Predictive parity if the subjects in the protected and unprotected groups have equal PPV. We could use the following code to assess it:
 
@@ -49,7 +49,7 @@ me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.ppv")
 predictions$score(me, task = adult_test) #Should close to 1
 ```
 
-* False positive error rate balance, also referred to as predictive equality.
+1. False positive error rate balance, also referred to as predictive equality.
 
 A classifier satisfies predictive equality if the subjects in the protected and unprotected groups have equal FPR. We could use the following code to assess it:
 
@@ -58,7 +58,7 @@ me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.fpr")
 predictions$score(me, task = adult_test) #Should close to 1
 ```
 
-* False negative error rate balance, also referred to as equal opportunity.
+1. False negative error rate balance, also referred to as equal opportunity.
 
 A classifier satisfies equal opportunity if the subjects in the protected and unprotected groups have equal FNR. We could use the following code to assess it:
 
@@ -67,7 +67,7 @@ me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.fnr")
 predictions$score(me, task = adult_test) #Should close to 1
 ```
 
-* Equalized Odds
+1. Equalized Odds
 
 Users are expected to evaluate Equalized Odds by ratio or absolute difference. A classifier satisfies Equalized Odds if the subjects in the protected and unprotected groups have equal TPR and equal FPR. So we could use the following code to assess Equalized Odds:
 
@@ -81,7 +81,7 @@ me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.fpr")
 predictions$score(me, task = adult_test) #Should close to 1
 ```
 
-* Conditional use accuracy equality
+1. Conditional use accuracy equality
 
 A classifier satisfies Conditional use accuracy equality if the subjects in the protected and unprotected groups have equal PPV and equal NPV. We could use ratio or absolute difference to assess it:
 
@@ -95,14 +95,14 @@ me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.npv")
 predictions$score(me, task = adult_test) #Should close to 1
 ```
 
-* Overall accuracy equality
+1. Overall accuracy equality
 
 A classifier satisfies Overall accuracy equality if the subject in the protected and unprotected groups have equal prediction accuracy. We could use the following code to assess it:
 
 ```r
 ```
 
-* Treatment equality
+1. Treatment equality
 
 A classifier satisfies this definition if the subjects in the protected and unprotected groups have an equal ratio of FN and FP, satisfying the formula:
 
@@ -120,19 +120,19 @@ predictions$score(me2, task = adult_test)
 
 ## Metrics based on Predicted Probability
 
-* Test-fairness, also known as calibration or matching conditional frequencies.
+1. Test-fairness, also known as calibration or matching conditional frequencies.
 
 A classifier satisfies Test-fairness if individuals with the same predicted probability score have the same probability to be classified in the positive class when they belong to either the protected or the unprotected group:
 
-* Well-calibration is an extension of the previous definition.
+1. Well-calibration is an extension of the previous definition.
 
 A classifier satisfies Well-calibration if individuals inside or outside the protected group have the same predicted probability score **S** they must have the same probability of being classified in the positive class, and this probability must be equal to **S**.
 
-* Balance for positive class.
+1. Balance for positive class.
 
 A classifier satisfies this definition if the subjects constituting the positive class from both protected and unprotected groups have equal average predicted probability score **S**. This means that the expected value of probability score for the protected and unprotected groups with positive actual outcome **Y** is the same.
 
-* Balance for negative class.
+1. Balance for negative class.
 
 A classifier satisfies this definition if the subjects constituting the negative class from both protected and unprotected groups have equal average predicted probability score **S**. This means that the expected value of probability score for the protected and unprotected groups with negative actual outcome **Y** is the same, satisfying the formula:
 
