@@ -128,4 +128,12 @@ A classifier satisfies Test-fairness if individuals with the same predicted prob
 
 A classifier satisfies Well-calibration if individuals inside or outside the protected group have the same predicted probability score **S** they must have the same probability of being classified in the positive class, and this probability must be equal to **S**.
 
+* Balance for positive class.
+
+A classifier satisfies this definition if the subjects constituting the positive class from both protected and unprotected groups have equal average predicted probability score **S**. This means that the expected value of probability score for the protected and unprotected groups with positive actual outcome **Y** is the same.
+
+* Balance for negative class.
+
+A classifier satisfies this definition if the subjects constituting the negative class from both protected and unprotected groups have equal average predicted probability score **S**. This means that the expected value of probability score for the protected and unprotected groups with negative actual outcome **Y** is the same, satisfying the formula:
+
 
