@@ -38,7 +38,7 @@ me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.tpr")
 predictions$score(me, task = adult_test)
 ```
 
-## Complex Metrics (Source: (wikipedia)[https://en.wikipedia.org/wiki/Fairness_(machine_learning)]
+## Metrics based on Binary Outcome [Source: (wikipedia)](https://en.wikipedia.org/wiki/Fairness_(machine_learning))
 
 * Predictive parity, also referred to as outcome test.
 
@@ -117,5 +117,15 @@ me2 = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.fn))
 predictions$score(me1, task = adult_test)
 predictions$score(me2, task = adult_test)
 ```
+
+## Metrics based on Predicted Probability
+
+* Test-fairness, also known as calibration or matching conditional frequencies.
+
+A classifier satisfies Test-fairness if individuals with the same predicted probability score have the same probability to be classified in the positive class when they belong to either the protected or the unprotected group:
+
+* Well-calibration is an extension of the previous definition.
+
+A classifier satisfies Well-calibration if individuals inside or outside the protected group have the same predicted probability score **S** they must have the same probability of being classified in the positive class, and this probability must be equal to **S**.
 
 
