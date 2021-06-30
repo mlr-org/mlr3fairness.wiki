@@ -41,8 +41,17 @@ predictions$score(me, task = adult_test)
 ## Complex Metrics
 
 * Equalized Odds
+Users are expected to evaluate Equalized Odds by ratio or absolute difference. A classifier satisfies Equalized Odds if the subjects in the protected and unprotected groups have equal TPR and equal FPR. So we could use the following code to assess Equalized Odds:
 
-* Equalized Odds Bias
+```r
+me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.tpr"))
+predictions$score(me, task = adult_test) #Should close to 1
+```
+
+```r
+me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.tnr"))
+predictions$score(me, task = adult_test) #Should close to 1
+```
 
 
 
