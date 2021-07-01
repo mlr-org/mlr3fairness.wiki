@@ -1,5 +1,5 @@
 # Example Code
-###With the following preparations
+### With the following preparations
 ```r
 learner = lrn("classif.rpart", cp = .01)
 adult_train = tsk("adult_train")
