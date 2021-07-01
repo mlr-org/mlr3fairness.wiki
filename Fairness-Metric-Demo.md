@@ -1,5 +1,5 @@
 # Example Code
-With the following preparations
+###With the following preparations
 ```r
 learner = lrn("classif.rpart", cp = .01)
 adult_train = tsk("adult_train")
@@ -118,7 +118,7 @@ predictions = learner$predict(adult_test)
     predictions$score(me2, task = adult_test)
     ```
 
-# With the following preparations:
+### With the following preparations:
 
 Since the following metrics relied on predicted probability. We need to change the predict type
 ```r
