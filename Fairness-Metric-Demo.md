@@ -120,7 +120,7 @@ predictions = learner$predict(adult_test)
 
 ### With the following preparations:
 
-Since the following metrics relied on predicted probability. We need to change the predict type
+Since the following metrics relied on predicted probability score. We need to change the predict type:
 ```r
 learner = lrn("classif.rpart", cp = .01)
 adult_train = tsk("adult_train")
