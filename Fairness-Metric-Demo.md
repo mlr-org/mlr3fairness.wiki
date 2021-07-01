@@ -118,6 +118,18 @@ predictions = learner$predict(adult_test)
     predictions$score(me2, task = adult_test)
     ```
 
+# With the following preparations:
+
+Since the following metrics relied on predicted probability. We need to change the predict type
+```r
+learner = lrn("classif.rpart", cp = .01)
+adult_train = tsk("adult_train")
+adult_test = tsk("adult_test")
+learner$predict_type = "prob"
+learner$train(adult_train)
+predictions = learner$predict(adult_test)
+```
+
 ## Metrics based on Predicted Probability
 
 1. Test-fairness, also known as calibration or matching conditional frequencies.
