@@ -100,6 +100,8 @@ predictions = learner$predict(adult_test)
     A classifier satisfies Overall accuracy equality if the subject in the protected and unprotected groups have equal prediction accuracy. We could use the following code to assess it:
 
     ```r
+    me = MeasureFairness$new("groupwise_quotient", base_measure = msr("classif.acc"))
+    predictions$score(me, task = adult_test) #Should close to 1
     ```
 
 1. Treatment equality
@@ -130,7 +132,7 @@ learner$train(adult_train)
 predictions = learner$predict(adult_test)
 ```
 
-## Metrics based on Predicted Probability
+## Metrics based on Predicted Probability Score (This would require the implementation of Probability Score)
 
 1. Test-fairness, also known as calibration or matching conditional frequencies.
 
