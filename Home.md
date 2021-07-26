@@ -10,7 +10,6 @@ To be more specifically, there are three milestones of this project:
 * Implement debiasing methods.
 * Create appropriate visualizations.
 
-![mlr3 family](https://www.wei-siyi.com/images/mlr3_demo.jpg)
 
 # Project Details
 
